@@ -1,0 +1,6 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "\.(sqlite|db|md|json)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 403 ^/(inc|pages|data)/
