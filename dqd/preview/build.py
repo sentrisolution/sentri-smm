@@ -8,5 +8,5 @@ for fam,pk,fs in(('Comm','commissioner',('latin-ext-flar','latin-flar','cyrillic
         r={'latin-ext':'U+0100-02BA,U+1E00-1E9F,U+20A0-20C0','latin':'U+0000-00FF,U+0131,U+02BB-02DC,U+2000-206F,U+2116,U+2190-2193,U+2212','cyrillic':'U+0301,U+0400-045F,U+0490-0491'}[f.rsplit('-',1)[0]]
         css+=f"@font-face{{font-family:{fam};font-weight:200 900;font-display:swap;src:url({font(glob.glob(F+f'fontsource-variable-{pk}-*/package/files/{pk}-{f}-normal.woff2')[0])});unicode-range:{r}}}\n"
 S=lambda n:open(f'{H}/src/{n}').read()
-out=S('index.html').replace('/*FONTS*/',css).replace('/*CSS*/',S('style.css')).replace('/*DATA*/','const D='+json.dumps(D,ensure_ascii=False).replace('</','<\\/')+';').replace('/*JS*/',S('site.js')+'\n'+S('admin.js'))
+out=S('index.html').replace('/*FONTS*/',css).replace('/*CSS*/',S('style.css')).replace('/*DATA*/','const D='+json.dumps(D,ensure_ascii=False).replace('</','<\\/')+';').replace('/*JS*/',S('i18n.js')+'\n'+S('site.js')+'\n'+S('admin.js'))
 open(H+'/index.html','w').write(out); print(len(out)//1024,'KB')
