@@ -1,0 +1,5 @@
+<?php
+function cp_audit(string $id, string $act, bool $post): string {
+    $q = trim((string)($_GET['q'] ?? '')); $w = $q === '' ? '1' : '(user_name LIKE ? OR action LIKE ? OR object LIKE ?)'; $a = $q === '' ? [] : array_fill(0,3,'%'.addcslashes($q,'%_\\').'%'); $n = (int)DB::val("SELECT COUNT(*) FROM audit_log WHERE $w",$a); $p = max(1,(int)($_GET['s'] ?? 1)); $r = []; foreach (DB::all("SELECT * FROM audit_log WHERE $w ORDER BY id DESC LIMIT ".(($p-1)*50).',50',$a) as $x) $r[] = '<tr><td class="num" style="white-space:nowrap">'.dmy($x['at']).'</td><td>'.e($x['user_name']).'</td><td>'.e(t($x['action'])).'</td><td>'.e($x['object']).'</td><td class="num mute">'.e($x['ip']).'</td></tr>';
+    return Cp::h(t('Dəyişiklik tarixçəsi')).'<form class="fl2" role="search"><input type="search" name="q" value="'.e($q).'" placeholder="'.t('İstifadəçi, əməliyyat və ya ad').'" aria-label="'.t('Axtarış').'"><button class="btn o">'.t('Axtar').'</button></form>'.Cp::tbl(['Vaxt','İstifadəçi','Əməliyyat','Nə','IP'],$r).Cp::pager($n,50,$p);
+}

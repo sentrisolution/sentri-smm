@@ -1,0 +1,1 @@
+<?php require_once '_parts.php'; echo p_inner(http_response_code() === 404 ? t('Səhifə tapılmadı') : t('Xəta baş verdi')); ?><div class="w" style="padding-top:44px;padding-bottom:90px"><?= $m ? '<p>'.e($m).'</p>' : '' ?><a class="btn" href="<?= u() ?>"><?= t('Ana səhifəyə qayıt') ?></a></div>

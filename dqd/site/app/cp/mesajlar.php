@@ -1,0 +1,8 @@
+<?php
+function cp_mesajlar(string $id, string $act, bool $post): string {
+    $K = ['elaqe'=>'Əlaqə forması','anket'=>'Müəllif anketi'];
+    if ($id === '') { $r = []; $n = (int)DB::val('SELECT COUNT(*) FROM messages WHERE deleted_at IS NULL'); $p = max(1,(int)($_GET['s'] ?? 1)); foreach (DB::all('SELECT * FROM messages WHERE deleted_at IS NULL ORDER BY id DESC LIMIT '.(($p-1)*40).',40') as $x) $r[] = '<tr><td><a href="'.cp('mesajlar/'.$x['id']).'">'.($x['seen'] ? e($x['name']) : '<b>'.e($x['name']).'</b>').'</a><br><span class="mute sm">'.e($x['email']).'</span></td><td>'.t($K[$x['kind']]).'</td><td class="num">'.dmy($x['created_at']).'</td><td>'.($x['seen'] ? '' : '<span class="tag y">'.t('Yeni').'</span>').'</td></tr>'; return Cp::h(t('Mesajlar və anketlər')).Cp::tbl(['Kimdən','Növ','Tarix',''],$r).Cp::pager($n,40,$p); }
+    $x = DB::row('SELECT * FROM messages WHERE id=? AND deleted_at IS NULL',[(int)$id]) ?? throw new HttpError('',404); if ($post && $act === 'sil') { DB::upd('messages',['deleted_at'=>date('Y-m-d H:i:s')],(int)$id); audit('Mesaj silindi',$x['name']); Cp::done(t('Zibil qutusuna atıldı'),'mesajlar'); }
+    if (!$x['seen']) DB::upd('messages',['seen'=>1],(int)$id); $o = ''; foreach (json_decode($x['data'],true) ?: [] as $k=>$v) $o .= '<dt>'.e(t($k)).'</dt><dd>'.nl2br(e($v)).'</dd>';
+    return Cp::h($x['name'],'<a class="btn" href="mailto:'.e($x['email']).'">'.t('Cavab yaz').'</a>').'<div class="box"><dl class="kv"><dt>'.t('Növ').'</dt><dd>'.t($K[$x['kind']]).'</dd><dt>'.t('E-poçt').'</dt><dd>'.e($x['email']).'</dd><dt>'.t('Göndərilib').'</dt><dd>'.dmy($x['created_at']).'</dd>'.$o.'</dl></div>'.Cp::post("mesajlar/$id/sil",'Sil',[],'btn d s',t('Silinsin?'));
+}

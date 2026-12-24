@@ -1,0 +1,2 @@
+<?php require_once '_parts.php'; echo p_inner($h); ?>
+<div class="w" style="padding-top:44px;padding-bottom:90px"><div class="cards" style="margin:0"><?= implode('',array_map('p_card',$l)) ?></div><?php if ($last > 1): ?><nav class="pager" aria-label="<?= t('Səhifələr') ?>"><?php for ($n = 1; $n <= $last; $n++): ?><a class="btn s<?= $n === $p ? '' : ' o' ?>" href="<?= u($route).($n > 1 ? "?s=$n" : '') ?>"<?= $n === $p ? ' aria-current="page"' : '' ?>><?= $n ?></a><?php endfor ?></nav><?php endif ?></div>

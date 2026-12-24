@@ -1,0 +1,673 @@
+Menyu|Menu|Меню|Menü
+Arxiv|Archive|Архив|Arşiv
+Məqalələr|Articles|Статьи|Makaleler
+Xəbərlər|News|Новости|Haberler
+Yazı qaydaları|Author guidelines|Правила для авторов|Yazım kuralları
+Redaksiya heyəti|Editorial board|Редколлегия|Yayın kurulu
+Əlaqə|Contact|Контакты|İletişim
+Məqalə göndər|Submit an article|Отправить статью|Makale gönder
+Axtar|Search|Найти|Ara
+Nəşr|Frequency|Периодичность|Yayın sıklığı
+İldə # dəfə|# times a year|# раза в год|Yılda # kez
+Son say|Current issue|Текущий номер|Son sayı
+#, # məqalə|#, # articles|#, статей: #|#, # makale
+Bütöv say (PDF)|Full issue (PDF)|Весь номер (PDF)|Tüm sayı (PDF)
+Bütün saylar|All issues|Все номера|Tüm sayılar
+Cild #, say #|Vol. #, No. #|Том #, № #|Cilt #, Sayı #
+Cild #, say #, #|Vol. #, No. #, #|Том #, № #, #|Cilt #, Sayı #, #
+Cild #, say # üz qabığı|Cover of Vol. #, No. #|Обложка: том #, № #|Cilt #, Sayı # kapağı
+Bütün xəbərlər|All news|Все новости|Tüm haberler
+Elan|Announcement|Объявление|Duyuru
+Araşdırmanızı jurnalda dərc edin|Publish your research with us|Опубликуйте своё исследование в журнале|Araştırmanızı dergimizde yayımlayın
+səhifə həcm|pages per article|страниц в статье|sayfa uzunluk
+sözlük xülasə|words in the abstract|слов в аннотации|kelimelik özet
+açar söz, üç dildə|keywords in three languages|ключевых слов на трёх языках|anahtar kelime, üç dilde
+ədəbiyyat mənbəyi|references|источников литературы|kaynak
+“Dədə Qorqud” Elmi Tədqiqat Laboratoriyası Azərbaycan Respublikası Prezidentinin # fevral #-cu il tarixli # №-li sərəncamı əsasında yaradılıb və Bakı Dövlət Universitetinin Filologiya fakültəsində fəaliyyət göstərir.|The Dede Korkut Research Laboratory was established under the order of the President of the Republic of Azerbaijan dated # February #, No. #, and operates at the Faculty of Philology of Baku State University.|Научно-исследовательская лаборатория «Деде Горгуд» создана на основании распоряжения Президента Азербайджанской Республики от # февраля # года № # и работает на филологическом факультете Бакинского государственного университета.|“Dede Korkut” Bilimsel Araştırma Laboratuvarı, Azerbaycan Cumhurbaşkanının # Şubat # tarihli ve # sayılı kararıyla kurulmuştur ve Bakü Devlet Üniversitesi Filoloji Fakültesinde faaliyet göstermektedir.
+Laboratoriya haqqında|About the laboratory|О лаборатории|Laboratuvar hakkında
+Kitablar|Books|Книги|Kitaplar
+Jurnal|Journal|Журнал|Dergi
+Haqqında|About|О журнале|Hakkında
+Sertifikatlar|Certificates|Сертификаты|Sertifikalar
+Müəlliflərə|For authors|Авторам|Yazarlara
+Elanlar|Announcements|Объявления|Duyurular
+Köşə yazıları|Columns|Авторские колонки|Köşe yazıları
+Sayt|Website|Сайт|Site
+Admin panel|Admin panel|Админ-панель|Yönetim paneli
+Əsas menyu|Main menu|Главное меню|Ana menü
+Jurnal seçin|Choose a journal|Выберите журнал|Dergi seçin
+Məqalə, müəllif və ya açar söz|Article, author or keyword|Статья, автор или ключевое слово|Makale, yazar veya anahtar kelime
+Xüsusi nəşrlər|Special publications|Специальные издания|Özel yayınlar
+PDF, # səhifə|PDF, # pages|PDF, # стр.|PDF, # sayfa
+İl|Year|Год|Yıl
+Həcm|Length|Объём|Hacim
+# səhifə|# pages|страниц: #|# sayfa
+Mündəricat|Contents|Содержание|İçindekiler
+Bu sayın məqalələri hələ ayrıca daxil edilməyib. Bütöv PDF açıqdır.|The articles of this issue have not been added separately yet. The full PDF is available.|Статьи этого номера пока не добавлены по отдельности. Доступен полный PDF.|Bu sayının makaleleri henüz ayrı ayrı eklenmedi. Tam PDF açıktır.
+Bu sayda seçilmiş dildə məqalə yoxdur.|This issue has no articles in the selected language.|В этом номере нет статей на выбранном языке.|Bu sayıda seçilen dilde makale yok.
+Hələ dərc olunmuş say yoxdur.|No issues have been published yet.|Опубликованных номеров пока нет.|Henüz yayımlanmış sayı yok.
+İlk say hələ dərc olunmayıb|The first issue has not been published yet|Первый номер ещё не опубликован|İlk sayı henüz yayımlanmadı
+Məqalə qəbulu açıqdır.|Submissions are open.|Приём статей открыт.|Makale kabulü açıktır.
+Xülasə|Abstract|Аннотация|Özet
+Ədəbiyyat|References|Литература|Kaynakça
+PDF-i aç|Open PDF|Открыть PDF|PDF'yi aç
+Say|Issue|Номер|Sayı
+Səhifələr|Pages|Страницы|Sayfalar
+Daxil olub|Received|Поступила|Geliş tarihi
+Baxış / yükləmə|Views / downloads|Просмотры / загрузки|Görüntüleme / indirme
+Necə sitat gətirməli|How to cite|Как цитировать|Nasıl alıntılanır
+Kopyala|Copy|Копировать|Kopyala
+Açar sözlər|Keywords|Ключевые слова|Anahtar kelimeler
+Məqalənin birinci səhifəsi|First page of the article|Первая страница статьи|Makalenin ilk sayfası
+Bütün illər|All years|Все годы|Tüm yıllar
+# məqalə|# articles|Статей: #|# makale
+Məqalələr (#)|Articles (#)|Статьи (#)|Makaleler (#)
+Nəticə tapılmadı. Başqa söz yoxlayın.|No results. Try another word.|Ничего не найдено. Попробуйте другое слово.|Sonuç bulunamadı. Başka bir kelime deneyin.
+Ana səhifə|Home|Главная|Ana sayfa
+Səhifə tapılmadı|Page not found|Страница не найдена|Sayfa bulunamadı
+Ana səhifəyə qayıt|Back to home|Вернуться на главную|Ana sayfaya dön
+Redaktor|Editor|Редактор|Editör
+Cəmi # sertifikat, hər biri PDF.|# certificates, each as a PDF.|Сертификатов: #, каждый в формате PDF.|Toplam # sertifika, her biri PDF.
+Adınız|Your name|Ваше имя|Adınız
+E-poçt|Email|Эл. почта|E-posta
+Mesaj|Message|Сообщение|Mesaj
+Göndər|Send|Отправить|Gönder
+Ad|First name|Имя|Ad
+Soyad|Last name|Фамилия|Soyad
+Ata adı|Father's name|Отчество|Baba adı
+(istəyə görə)|(optional)|(необязательно)|(isteğe bağlı)
+Elmi dərəcə və ad|Academic degree and title|Учёная степень и звание|Akademik derece ve unvan
+İş yeri|Affiliation|Место работы|Kurum
+Ölkə və şəhər|Country and city|Страна и город|Ülke ve şehir
+Telefon|Phone|Телефон|Telefon
+İstiqamət|Field|Направление|Alan
+Folklorşünaslıq|Folklore studies|Фольклористика|Halk bilimi
+Ədəbiyyatşünaslıq|Literary studies|Литературоведение|Edebiyat bilimi
+Dil və nəzəri məsələlər|Language and theory|Язык и вопросы теории|Dil ve kuramsal konular
+Etnoqrafiya|Ethnography|Этнография|Etnografya
+Məqalənin adı|Article title|Название статьи|Makalenin adı
+Xülasə (#–# söz)|Abstract (#–# words)|Аннотация (#–# слов)|Özet (#–# kelime)
+Açar sözlər (ən azı #)|Keywords (at least #)|Ключевые слова (не менее #)|Anahtar kelimeler (en az #)
+Məqalə faylı|Article file|Файл статьи|Makale dosyası
+DOC, DOCX və ya PDF, ən çoxu # MB|DOC, DOCX or PDF, up to # MB|DOC, DOCX или PDF, до # МБ|DOC, DOCX veya PDF, en fazla # MB
+Məqalənin orijinal olduğunu və başqa jurnala göndərilmədiyini təsdiq edirəm.|I confirm that the article is original and has not been submitted to another journal.|Подтверждаю, что статья оригинальна и не направлена в другой журнал.|Makalenin özgün olduğunu ve başka bir dergiye gönderilmediğini onaylıyorum.
+Məqaləniz qeydə alındı|Your article has been registered|Ваша статья зарегистрирована|Makaleniz kaydedildi
+Admin paneldə bax|View in admin panel|Открыть в админ-панели|Yönetim panelinde gör
+Etik qaydalar|Publication ethics|Этические правила|Etik kurallar
+Bu səhifənin mətni köhnə saytda yoxdur, redaksiya təqdim etməlidir.|The old site has no text for this page; the editors need to provide it.|На старом сайте нет текста этой страницы, его должна предоставить редакция.|Bu sayfanın metni eski sitede yok, yayın kurulunun sağlaması gerekiyor.
+İdarəetmə|Administration|Управление|Yönetim
+Bölmələr|Sections|Разделы|Bölümler
+Ana panel|Dashboard|Главная панель|Gösterge paneli
+Jurnallar|Journals|Журналы|Dergiler
+Saylar|Issues|Номера|Sayılar
+Müəlliflər|Authors|Авторы|Yazarlar
+Gələn məqalələr|Submissions|Поступившие статьи|Gelen makaleler
+Xəbər və elanlar|News and announcements|Новости и объявления|Haber ve duyurular
+Ana səhifə və dizayn|Home page and design|Главная и дизайн|Ana sayfa ve tasarım
+Dillər|Languages|Языки|Diller
+Parametrlər|Settings|Настройки|Ayarlar
+İstifadəçilər|Users|Пользователи|Kullanıcılar
+Dəyişiklik tarixçəsi|Change history|История изменений|Değişiklik geçmişi
+Rol|Role|Роль|Rol
+Super admin|Super admin|Суперадмин|Süper yönetici
+Kontent|Content|Контент|İçerik
+Baxış|Viewer|Просмотр|İzleyici
+Xəbər əlavə et|Add news|Добавить новость|Haber ekle
+Say əlavə et|Add issue|Добавить номер|Sayı ekle
++ Məqalə əlavə et|+ Add article|+ Добавить статью|+ Makale ekle
+Məqalə əlavə et|Add article|Добавить статью|Makale ekle
+say|issues|номеров|sayı
+məqalə|articles|статей|makale
+müəllif|authors|авторов|yazar
+yeni müraciət|new submissions|новых заявок|yeni başvuru
+Son dəyişikliklər|Recent changes|Последние изменения|Son değişiklikler
+Hələ dəyişiklik yoxdur. İstənilən bölmədə nəyisə dəyişin, burada görünəcək.|No changes yet. Edit something in any section and it will appear here.|Изменений пока нет. Измените что-нибудь в любом разделе, и это появится здесь.|Henüz değişiklik yok. Herhangi bir bölümde bir şey değiştirin, burada görünecek.
+Hələ dəyişiklik yoxdur.|No changes yet.|Изменений пока нет.|Henüz değişiklik yok.
+Panelin dili|Panel language|Язык панели|Panel dili
+Admin menyu|Admin menu|Меню админки|Yönetim menüsü
+Yeni jurnal|New journal|Новый журнал|Yeni dergi
+Redaktə|Edit|Изменить|Düzenle
+Saytda bax|View on site|Посмотреть на сайте|Sitede gör
+Hər jurnalın öz ana səhifəsi, arxivi, rəngi və ISSN-i olur. İkinci jurnal əlavə olunanda saytın yuxarısında jurnal seçimi görünür.|Each journal has its own home page, archive, colour and ISSN. When a second journal is added, a journal switcher appears at the top of the site.|У каждого журнала своя главная страница, архив, цвет и ISSN. Когда добавлен второй журнал, вверху сайта появляется выбор журнала.|Her derginin kendi ana sayfası, arşivi, rengi ve ISSN'i olur. İkinci dergi eklendiğinde sitenin üstünde dergi seçimi görünür.
+Yeni say|New issue|Новый номер|Yeni sayı
+Məqalə|Article|Статья|Makale
+Status|Status|Статус|Durum
+Dərc olunub|Published|Опубликовано|Yayımlandı
+Səhifə|Page|Страница|Sayfa
+Dil|Language|Язык|Dil
+Başlıq və ya müəllif|Title or author|Название или автор|Başlık veya yazar
+Axtarış|Search|Поиск|Arama
+yoxdur|none|нет|yok
+Yeni|New|Новая|Yeni
+Baxışda|In review|На рассмотрении|İncelemede
+Qəbul edilib|Accepted|Принято|Kabul edildi
+Rədd edilib|Rejected|Отклонено|Reddedildi
+Məqaləyə çevir|Convert to article|Сделать статьёй|Makaleye dönüştür
+Yeni yazı|New post|Новая запись|Yeni yazı
+Hamısı|All|Все|Tümü
+Xəbər|News|Новость|Haber
+Köşə yazısı|Column|Колонка|Köşe yazısı
+Kitab|Book|Книга|Kitap
+Başlıq|Title|Заголовок|Başlık
+(başlıqsız)|(untitled)|(без названия)|(başlıksız)
+Növ|Type|Тип|Tür
+Tarix|Date|Дата|Tarih
+Sil|Delete|Удалить|Sil
+Yeni səhifə|New page|Новая страница|Yeni sayfa
+Ünvan|Address|Адрес|Adres
+Mətn|Text|Текст|Metin
+Hazır|Ready|Готово|Hazır
+Mətn gözlənilir|Text needed|Нужен текст|Metin bekleniyor
+Hakimlik prosesi|Peer review process|Процесс рецензирования|Hakemlik süreci
+Açıq giriş siyasəti|Open access policy|Политика открытого доступа|Açık erişim politikası
+Beynəlxalq indekslər|International indices|Международные индексы|Uluslararası indeksler
+Əməkdaşlıq|Cooperation|Сотрудничество|İş birliği
+Giriş hissəsi|Hero section|Первый экран|Giriş bölümü
+Böyük başlıq|Main heading|Главный заголовок|Ana başlık
+Altındakı mətn|Text below it|Текст под ним|Altındaki metin
+Rəsm|Painting|Картина|Resim
+Rənglər|Colours|Цвета|Renkler
+Əsas rəng|Main colour|Основной цвет|Ana renk
+Vurğu rəngi|Accent colour|Акцентный цвет|Vurgu rengi
+İlkin rənglərə qayıt|Reset colours|Вернуть исходные цвета|İlk renklere dön
+Ana səhifənin blokları|Home page blocks|Блоки главной страницы|Ana sayfa blokları
+İşarəni götürəndə blok gizlənir, oxlarla sırası dəyişir.|Untick a block to hide it; use the arrows to change the order.|Снимите отметку, чтобы скрыть блок; порядок меняется стрелками.|İşareti kaldırınca blok gizlenir, oklarla sırası değişir.
+Son say və mündəricat|Current issue and contents|Текущий номер и содержание|Son sayı ve içindekiler
+Arxiv lenti|Archive strip|Лента архива|Arşiv şeridi
+Xəbərlər və elanlar|News and announcements|Новости и объявления|Haberler ve duyurular
+Məqalə qəbulu|Call for papers|Приём статей|Makale kabulü
+Saxla|Save|Сохранить|Kaydet
+Göstər|Show|Показывать|Göster
+Yuxarı|Up|Вверх|Yukarı
+Aşağı|Down|Вниз|Aşağı
+Hər sütun bir dildir|Each column is a language|Каждый столбец – один язык|Her sütun bir dildir
+Saytda görünən dillər|Languages shown on the site|Языки, видимые на сайте|Sitede görünen diller
+Bağladığınız dil saytın yuxarısından dərhal yox olur. Yazdığınız tərcümələr silinmir, dili açanda geri qayıdır.|A language you turn off disappears from the site header at once. Your translations are kept and return when you turn it back on.|Отключённый язык сразу исчезает из шапки сайта. Переводы не удаляются и вернутся, когда вы снова включите язык.|Kapattığınız dil sitenin üstünden hemen kaybolur. Yazdığınız çeviriler silinmez, dili açınca geri gelir.
+# xəbər|# posts|записей: #|# haber
+Əsas dil|Main language|Основной язык|Ana dil
+Açıq|On|Включён|Açık
+Bağlı|Off|Отключён|Kapalı
+Seçilmiş dildə tərcüməsi olmayan məqalə, xəbər və səhifə həmin dildə göstərilmir. Tərcümələri hər yazının redaktəsində, dil nişanlarının altında yazırsınız.|Articles, news and pages without a translation are not shown in that language. Add translations when editing each item, under its language tabs.|Статьи, новости и страницы без перевода на этом языке не показываются. Переводы вводятся при редактировании каждой записи, на вкладках языков.|Çevirisi olmayan makale, haber ve sayfalar o dilde gösterilmez. Çevirileri her yazının düzenleme ekranında, dil sekmelerinin altında girersiniz.
+Əlaqə məlumatları|Contact details|Контактные данные|İletişim bilgileri
+Mobil|Mobile|Мобильный|Cep telefonu
+Sayt Google-da görünsün|Show the site in Google|Показывать сайт в Google|Site Google'da görünsün
+İstifadəçilər və rollar|Users and roles|Пользователи и роли|Kullanıcılar ve roller
+Bölmə|Section|Раздел|Bölüm
+İdarə edir|Manages|Управляет|Yönetir
+Baxır|Views|Смотрит|Görüntüler
+Yox|No access|Нет доступа|Erişim yok
+Sol menyunun altındakı “Rol” seçimi ilə paneli hər rolun gözü ilə görə bilərsiniz. Hesab yaratma, parol sıfırlama və iki mərhələli giriş tam versiyada olacaq.|Use the “Role” selector under the left menu to see the panel as each role. Account creation, password reset and two-step sign-in will come in the full version.|Выберите «Роль» под левым меню, чтобы увидеть панель глазами каждой роли. Создание аккаунтов, сброс пароля и двухэтапный вход появятся в полной версии.|Sol menünün altındaki “Rol” seçimiyle paneli her rolün gözünden görebilirsiniz. Hesap oluşturma, parola sıfırlama ve iki adımlı giriş tam sürümde olacak.
+Jurnalın adı|Journal name|Название журнала|Derginin adı
+Qısa təsvir|Short description|Краткое описание|Kısa açıklama
+Jurnalın ana səhifəsində, adın altında görünür.|Shown on the journal's home page, below the name.|Показывается на главной странице журнала под названием.|Derginin ana sayfasında, adın altında görünür.
+DOI prefiksi|DOI prefix|Префикс DOI|DOI öneki
+Nəşr tezliyi|Publication frequency|Периодичность|Yayın sıklığı
+Jurnalın rəngi|Journal colour|Цвет журнала|Derginin rengi
+Jurnalı yarat|Create journal|Создать журнал|Dergiyi oluştur
+Cild|Volume|Том|Cilt
+Bütöv say PDF ünvanı|Full issue PDF address|Адрес PDF всего номера|Tüm sayının PDF adresi
+Şəkil|Image|Изображение|Görsel
+Sayı yarat|Create issue|Создать номер|Sayıyı oluştur
+Dərcdən çıxar|Unpublish|Снять с публикации|Yayından kaldır
+Bu sayın məqalələri (#)|Articles in this issue (#)|Статьи этого номера (#)|Bu sayının makaleleri (#)
+Hələ məqalə yoxdur.|No articles yet.|Статей пока нет.|Henüz makale yok.
+Yeni məqalə|New article|Новая статья|Yeni makale
+Məqalənin redaktəsi|Edit article|Редактирование статьи|Makaleyi düzenle
+Məqalə tapılmadı|Article not found|Статья не найдена|Makale bulunamadı
+Vergüllə ayırın.|Separate with commas.|Разделяйте запятыми.|Virgülle ayırın.
+Nəşr məlumatı|Publication details|Данные публикации|Yayın bilgileri
+Qaralama|Draft|Черновик|Taslak
+Arxivlənib|Archived|В архиве|Arşivlendi
+Məqalənin PDF faylı|Article PDF file|PDF-файл статьи|Makalenin PDF dosyası
+Hazırda PDF var. Dəyişmək üçün yenisini seçin.|A PDF is attached. Choose another to replace it.|PDF уже есть. Выберите новый, чтобы заменить.|Şu anda PDF var. Değiştirmek için yenisini seçin.
+Hələ PDF seçilməyib.|No PDF chosen yet.|PDF ещё не выбран.|Henüz PDF seçilmedi.
+Əlavə olunub|Attached|Добавлен|Eklendi
+Müəllif əlavə et|Add author|Добавить автора|Yazar ekle
+Ad, soyad|Full name|Имя и фамилия|Ad soyad
+Müəllifi çıxar|Remove author|Удалить автора|Yazarı çıkar
+Ədəbiyyat siyahısı|Reference list|Список литературы|Kaynakça listesi
+Hər mənbə ayrıca sətirdə.|One reference per line.|Каждый источник с новой строки.|Her kaynak ayrı satırda.
+Saxla və saytda dərc et|Save and publish|Сохранить и опубликовать|Kaydet ve sitede yayımla
+Qaralama kimi saxla|Save as draft|Сохранить как черновик|Taslak olarak kaydet
+Yazının redaktəsi|Edit post|Редактирование записи|Yazıyı düzenle
+Hələ müraciət yoxdur. Saytdakı formanı doldurun, müraciət dərhal burada görünəcək.|No submissions yet. Fill in the form on the site and it will appear here at once.|Заявок пока нет. Заполните форму на сайте, и заявка сразу появится здесь.|Henüz başvuru yok. Sitedeki formu doldurun, başvuru hemen burada görünecek.
+Formanı aç|Open the form|Открыть форму|Formu aç
+Sayı bütün məqalələri ilə dərc et|Publish issue with all its articles|Опубликовать номер со всеми статьями|Sayıyı tüm makaleleriyle yayımla
+Dərc et|Publish|Опубликовать|Yayımla
+Kontent rolu|Content role|Роль «Контент»|İçerik rolü
+yazı redaktorun təsdiqindən sonra dərc olunur.|the post is published after an editor approves it.|запись публикуется после одобрения редактора.|yazı, editör onayından sonra yayımlanır.
+Bu bölmə sizin rola bağlıdır|This section is closed to your role|Этот раздел закрыт для вашей роли|Bu bölüm rolünüze kapalı
+Bölməni yalnız icazəsi olan rollar görür.|Only roles with permission can see it.|Раздел видят только роли с доступом.|Bölümü yalnızca izni olan roller görür.
+Bu rol yalnız baxa bilər|This role can only view|Эта роль может только просматривать|Bu rol yalnızca görüntüleyebilir
+Vaxt|Time|Время|Zaman
+Əməliyyat|Action|Действие|İşlem
+Jurnal dəyişdi|Journal edited|Журнал изменён|Dergi değişti
+Say dəyişdi|Issue edited|Номер изменён|Sayı değişti
+Məqalə dəyişdi|Article edited|Статья изменена|Makale değişti
+Yazı dəyişdi|Post edited|Запись изменена|Yazı değişti
+Səhifə dəyişdi|Page edited|Страница изменена|Sayfa değişti
+Dizayn dəyişdi|Design changed|Дизайн изменён|Tasarım değişti
+Menyu dəyişdi|Menu changed|Меню изменено|Menü değişti
+Parametrlər dəyişdi|Settings changed|Настройки изменены|Ayarlar değişti
+Sıra dəyişdi|Order changed|Порядок изменён|Sıra değişti
+Giriş rəsmi|Hero painting|Картина первого экрана|Giriş resmi
+Silindi|Deleted|Удалено|Silindi
+Müraciət məqaləyə çevrildi|Submission converted to article|Заявка преобразована в статью|Başvuru makaleye dönüştürüldü
+Yeni məqalə daxil oldu|New submission received|Поступила новая статья|Yeni makale geldi
+Yeni məqalə yaradıldı|New article created|Создана новая статья|Yeni makale oluşturuldu
+Azərbaycan dilində başlığı yazın|Enter the title in the original language|Введите заголовок на языке оригинала|Başlığı özgün dilinde yazın
+Başlığı yazın|Enter a title|Введите заголовок|Başlığı yazın
+Bu adda jurnal var|A journal with this name already exists|Журнал с таким названием уже есть|Bu adda bir dergi var
+Bu cild və say artıq var|This volume and issue already exist|Такой том и номер уже есть|Bu cilt ve sayı zaten var
+Cild və say nömrəsini yazın|Enter the volume and issue numbers|Укажите том и номер|Cilt ve sayı numarasını yazın
+Fayl DOC, DOCX və ya PDF olmalı, # MB-ı keçməməlidir|The file must be DOC, DOCX or PDF and no larger than # MB|Файл должен быть DOC, DOCX или PDF и не больше # МБ|Dosya DOC, DOCX veya PDF olmalı ve # MB'ı geçmemeli
+Jurnalın adını yazın|Enter the journal name|Введите название журнала|Derginin adını yazın
+Kopyalandı|Copied|Скопировано|Kopyalandı
+Mətn seçildi, kopyalayın|Text selected, copy it|Текст выделен, скопируйте его|Metin seçildi, kopyalayın
+Brauzer kopyalamağa icazə vermədi|The browser blocked copying|Браузер запретил копирование|Tarayıcı kopyalamaya izin vermedi
+PDF əlavə olundu|PDF added|PDF добавлен|PDF eklendi
+Saxlanıldı|Saved|Сохранено|Kaydedildi
+Saxlanıldı, saytda görünür|Saved and visible on the site|Сохранено и видно на сайте|Kaydedildi, sitede görünüyor
+Qaralama saxlanıldı|Draft saved|Черновик сохранён|Taslak kaydedildi
+Yalnız PDF faylı seçin|Choose a PDF file only|Выберите только PDF-файл|Yalnızca PDF dosyası seçin
+Önizləmə: mesaj real göndərilmir|Preview: the message is not actually sent|Предпросмотр: сообщение не отправляется|Önizleme: mesaj gerçekten gönderilmez
+Şəkil əlavə olundu|Image added|Изображение добавлено|Görsel eklendi
+Ən azı bir müəllif yazın|Enter at least one author|Укажите хотя бы одного автора|En az bir yazar yazın
+Əvvəlcə bu sayı dərc edin və ya qaralama saxlayın|Publish this issue first, or save a draft|Сначала опубликуйте этот номер или сохраните черновик|Önce bu sayıyı yayımlayın veya taslak olarak kaydedin
+Təsdiqə göndərildi|Sent for approval|Отправлено на одобрение|Onaya gönderildi
+Uğursuz giriş|Failed sign-in|Неудачный вход|Başarısız giriş
+Çox sayda uğursuz cəhd. 15 dəqiqə sonra yoxlayın.|Too many failed attempts. Try again in 15 minutes.|Слишком много неудачных попыток. Повторите через 15 минут.|Çok fazla başarısız deneme. 15 dakika sonra tekrar deneyin.
+E-poçt və ya parol yanlışdır|Wrong email or password|Неверная эл. почта или пароль|E-posta veya parola yanlış
+Vaxt bitdi, yenidən daxil olun|Time is up, please sign in again|Время истекло, войдите снова|Süre doldu, yeniden giriş yapın
+Kod yanlışdır|Wrong code|Неверный код|Kod yanlış
+Giriş|Sign-in|Вход|Giriş
+Parol ən azı 10 simvol olmalıdır|The password must be at least 10 characters|Пароль должен быть не короче 10 символов|Parola en az 10 karakter olmalı
+Parol çox uzundur|The password is too long|Пароль слишком длинный|Parola çok uzun
+Diskdə yer çatmır: # MB lazımdır|Not enough disk space: # MB needed|Не хватает места на диске: нужно # МБ|Diskte yer yok: # MB gerekli
+və|and|и|ve
+cild #, say #|vol. #, no. #|т. #, № #|c. #, s. #
+s. #|pp. #|с. #|ss. #
+Səhifənin vaxtı bitib. Yeniləyib təkrar yoxlayın.|The page has expired. Refresh it and try again.|Срок действия страницы истёк. Обновите её и повторите.|Sayfanın süresi doldu. Yenileyip tekrar deneyin.
+Mesajlar və anketlər|Messages and questionnaires|Сообщения и анкеты|Mesajlar ve anketler
+Tərcümələr|Translations|Переводы|Çeviriler
+Fayllar|Files|Файлы|Dosyalar
+Köhnə ünvanlar|Old addresses|Старые адреса|Eski adresler
+Ehtiyat nüsxə|Backup|Резервная копия|Yedek
+Zibil qutusu|Recycle bin|Корзина|Çöp kutusu
+Sessiya bitib, yenidən daxil olun|Your session has ended, please sign in again|Сеанс завершён, войдите снова|Oturum sona erdi, yeniden giriş yapın
+Fayl çox böyükdür|The file is too large|Файл слишком большой|Dosya çok büyük
+Çıxış|Sign out|Выход|Çıkış
+Hesabım|My account|Мой аккаунт|Hesabım
+Bu əməliyyat sizin rola bağlıdır|Your role does not allow this action|Это действие недоступно для вашей роли|Rolünüz bu işleme izin vermiyor
+Parolun yenilənməsi|Password reset|Сброс пароля|Parola yenileme
+Yeni parol təyin etmək üçün keçid (1 saat keçərlidir):|Link to set a new password (valid for 1 hour):|Ссылка для установки нового пароля (действует 1 час):|Yeni parola belirleme bağlantısı (1 saat geçerlidir):
+Bu e-poçtla hesab varsa, keçid göndərildi.|If an account with this email exists, a link has been sent.|Если аккаунт с этой почтой существует, ссылка отправлена.|Bu e-posta ile bir hesap varsa bağlantı gönderildi.
+Keçidin vaxtı bitib. Yenisini istəyin.|The link has expired. Request a new one.|Срок действия ссылки истёк. Запросите новую.|Bağlantının süresi doldu. Yenisini isteyin.
+Parollar eyni deyil|The passwords do not match|Пароли не совпадают|Parolalar aynı değil
+Parol yeniləndi|Password reset|Пароль сброшен|Parola yenilendi
+Parol dəyişdi. İndi daxil ola bilərsiniz.|Password changed. You can sign in now.|Пароль изменён. Теперь можно войти.|Parola değişti. Şimdi giriş yapabilirsiniz.
+Telefonunuzdakı tətbiqdə görünən 6 rəqəmli kodu yazın.|Enter the 6-digit code shown in the app on your phone.|Введите 6-значный код из приложения на телефоне.|Telefonunuzdaki uygulamada görünen 6 haneli kodu yazın.
+Kod|Code|Код|Kod
+Yeni parol|New password|Новый пароль|Yeni parola
+Yeni parol, təkrar|New password again|Новый пароль ещё раз|Yeni parola, tekrar
+Parol|Password|Пароль|Parola
+Keçid göndər|Send link|Отправить ссылку|Bağlantı gönder
+Daxil ol|Sign in|Войти|Giriş yap
+Parolu unutmusunuz?|Forgot your password?|Забыли пароль?|Parolanızı mı unuttunuz?
+Girişə qayıt|Back to sign-in|Вернуться ко входу|Girişe dön
+Saytı aç|Open the website|Открыть сайт|Siteyi aç
+Adi mətn|Normal text|Обычный текст|Normal metin
+Kiçik başlıq|Small heading|Малый заголовок|Küçük başlık
+Qalın|Bold|Полужирный|Kalın
+Maili|Italic|Курсив|İtalik
+Siyahı|List|Список|Liste
+Nömrəli siyahı|Numbered list|Нумерованный список|Numaralı liste
+Sitat|Quote|Цитата|Alıntı
+Keçid|Link|Ссылка|Bağlantı
+Keçidin ünvanı|Link address|Адрес ссылки|Bağlantı adresi
+Şəkil əlavə et|Add image|Добавить изображение|Görsel ekle
+Formatı təmizlə|Clear formatting|Очистить формат|Biçimi temizle
+HTML kodu|HTML code|HTML-код|HTML kodu
+Hələ heç nə yoxdur.|Nothing here yet.|Пока ничего нет.|Henüz bir şey yok.
+Hazırkı fayl|Current file|Текущий файл|Mevcut dosya
+Dəyişmək üçün yenisini seçin.|Choose a new one to replace it.|Чтобы заменить, выберите новый.|Değiştirmek için yenisini seçin.
+Faylı çıxar|Remove the file|Убрать файл|Dosyayı kaldır
+Fayl seçilməyib.|No file selected.|Файл не выбран.|Dosya seçilmedi.
+Jurnal tapılmadı|Journal not found|Журнал не найден|Dergi bulunamadı
+Bu sayda DOI-si olan məqalə yoxdur|No article in this issue has a DOI|В этом номере нет статей с DOI|Bu sayıda DOI'si olan makale yok
+Fayl yüklənmədi|The file was not uploaded|Файл не загружен|Dosya yüklenmedi
+Fayl # MB-dan böyük olmamalıdır|The file must not exceed # MB|Файл не должен превышать # МБ|Dosya # MB'den büyük olmamalı
+Yalnız JPG, PNG, WebP və ya GIF şəkli seçin|Choose a JPG, PNG, WebP or GIF image only|Выберите изображение JPG, PNG, WebP или GIF|Yalnızca JPG, PNG, WebP veya GIF görseli seçin
+Fayl DOC, DOCX və ya PDF olmalıdır|The file must be DOC, DOCX or PDF|Файл должен быть DOC, DOCX или PDF|Dosya DOC, DOCX veya PDF olmalı
+Fayl saxlanılmadı. Serverdə yer və icazələri yoxlayın.|The file was not saved. Check disk space and permissions on the server.|Файл не сохранён. Проверьте место и права на сервере.|Dosya kaydedilemedi. Sunucudaki yeri ve izinleri kontrol edin.
+Şəkil oxunmadı|The image could not be read|Не удалось прочитать изображение|Görsel okunamadı
+Şəklin ölçüsü çox böyükdür|The image dimensions are too large|Размеры изображения слишком велики|Görselin boyutları çok büyük
+Fayl hələ köçürülməyib|The file has not been transferred yet|Файл ещё не перенесён|Dosya henüz aktarılmadı
+Səhifənin vaxtı bitib|The page has expired|Срок действия страницы истёк|Sayfanın süresi doldu
+Xəta baş verdi|Something went wrong|Произошла ошибка|Bir hata oluştu
+Axtardığınız səhifə yoxdur və ya bu dildə mövcud deyil.|The page you are looking for does not exist or is not available in this language.|Страница не существует или недоступна на этом языке.|Aradığınız sayfa yok veya bu dilde mevcut değil.
+Məktub göndərilmədi|The email was not sent|Письмо не отправлено|E-posta gönderilemedi
+Göndərilmədi. Yenidən yoxlayın.|Not sent. Please try again.|Не отправлено. Попробуйте ещё раз.|Gönderilmedi. Tekrar deneyin.
+Hesab sualının cavabı düzgün deyil|The answer to the sum is not correct|Неверный ответ на пример|İşlemin cevabı doğru değil
+Çox sayda göndəriş. Bir saat sonra yoxlayın.|Too many submissions. Try again in an hour.|Слишком много отправок. Повторите через час.|Çok fazla gönderim. Bir saat sonra tekrar deneyin.
+Bütün sahələri düzgün doldurun|Please fill in all fields correctly|Правильно заполните все поля|Tüm alanları doğru doldurun
+ORCID düzgün deyil|The ORCID is not valid|Неверный ORCID|ORCID geçerli değil
+Ən azı 5 açar söz yazın|Enter at least 5 keywords|Укажите не менее 5 ключевых слов|En az 5 anahtar kelime yazın
+Etik bəyannaməni təsdiqləyin|Please confirm the ethics statement|Подтвердите этическое заявление|Etik beyanı onaylayın
+Hörmətli #,|Dear #,|Уважаемый(ая) #,|Sayın #,
+“#” adlı məqaləniz qeydə alındı. Müraciətin nömrəsi: #. Redaksiya sizinlə əlaqə saxlayacaq.|Your article “#” has been registered. Submission number: #. The editorial office will contact you.|Ваша статья «#» зарегистрирована. Номер заявки: #. Редакция свяжется с вами.|“#” adlı makaleniz kaydedildi. Başvuru numarası: #. Yayın kurulu sizinle iletişime geçecektir.
+Ad, soyad (Azərbaycan dilində tam şəkildə)|Full name (in Azerbaijani)|Имя, фамилия (полностью, на азербайджанском)|Ad, soyad (Azerbaycan Türkçesiyle, tam olarak)
+Ad, soyad (İngilis dilində tam şəkildə)|Full name (in English)|Имя, фамилия (полностью, на английском)|Ad, soyad (İngilizce, tam olarak)
+Ölkə, şəhər|Country, city|Страна, город|Ülke, şehir
+İş yeri və ya hazırda təhsil aldığı müəssisə|Workplace or current place of study|Место работы или учёбы|Çalıştığı veya hâlen öğrenim gördüğü kurum
+Hazırda işləmir və ya təhsil almırsa, yaşadığı şəhər|City of residence, if not working or studying|Город проживания, если не работает и не учится|Çalışmıyor veya okumuyorsa yaşadığı şehir
+Elmi dərəcə (təhsil davam edirsə: bakalavriat, magistrant, doktorant)|Academic degree (if still studying: bachelor's, master's or doctoral student)|Учёная степень (если учёба продолжается: бакалавриат, магистратура, докторантура)|Akademik derece (öğrenim sürüyorsa: lisans, yüksek lisans, doktora)
+Məqalənin adı (Azərbaycan dilində)|Article title (in Azerbaijani)|Название статьи (на азербайджанском)|Makalenin adı (Azerbaycan Türkçesiyle)
+Açar sözlər (Azərbaycan dilində)|Keywords (in Azerbaijani)|Ключевые слова (на азербайджанском)|Anahtar kelimeler (Azerbaycan Türkçesiyle)
+Məqalənin adı (İngilis dilində)|Article title (in English)|Название статьи (на английском)|Makalenin adı (İngilizce)
+Açar sözlər (İngilis dilində)|Keywords (in English)|Ключевые слова (на английском)|Anahtar kelimeler (İngilizce)
+Bölmənin adı (Humanitar və ictimai elmlər)|Section (Humanities and social sciences)|Раздел (Гуманитарные и общественные науки)|Bölüm (Beşerî ve sosyal bilimler)
+Yaşadığı ünvan|Home address|Адрес проживания|Ev adresi
+Mobil telefon|Mobile phone|Мобильный телефон|Cep telefonu
+Müəllif anketi|Author questionnaire|Анкета автора|Yazar anketi
+# fayl hələ köhnə saytdadır.|# files are still on the old website.|Файлов на старом сайте: #.|# dosya hâlâ eski sitede.
+İndi köçür|Transfer now|Перенести сейчас|Şimdi aktar
+Son 3 gündə bazanın ehtiyat nüsxəsi yaradılmayıb.|No database backup has been made in the last 3 days.|За последние 3 дня резервная копия базы не создавалась.|Son 3 günde veritabanı yedeği alınmadı.
+Təsdiq gözləyən yazılar|Posts waiting for approval|Публикации, ожидающие одобрения|Onay bekleyen yazılar
+Baxış statistikası|Traffic|Посещаемость|Görüntüleme istatistiği
+Bu gün|Today|Сегодня|Bugün
+# gün|# days|# дн.|# gün
+Səhifə baxışı|Page views|Просмотры страниц|Sayfa görüntüleme
+PDF yükləmə|PDF downloads|Загрузки PDF|PDF indirme
+Ən çox oxunan məqalələr|Most read articles|Самые читаемые статьи|En çok okunan makaleler
+Yükləmə|Downloads|Загрузки|İndirme
+Son müraciətlər|Latest submissions|Последние заявки|Son başvurular
+İstifadəçi, əməliyyat və ya ad|User, action or name|Пользователь, действие или название|Kullanıcı, işlem veya ad
+İstifadəçi|User|Пользователь|Kullanıcı
+Nə|What|Что|Ne
+Yeni bölmə|New section|Новый раздел|Yeni bölüm
+Bölmələr məqalə göndərmə formasında və axtarışda görünür.|Sections appear in the submission form and in search.|Разделы видны в форме отправки статьи и в поиске.|Bölümler makale gönderme formunda ve aramada görünür.
+Bölmə silindi|Section deleted|Раздел удалён|Bölüm silindi
+Yoxdur|None|Нет|Yok
+Bölmənin adını yazın|Enter the section name|Введите название раздела|Bölümün adını yazın
+Bölmə dəyişdi|Section changed|Раздел изменён|Bölüm değişti
+Silinsin?|Delete this?|Удалить?|Silinsin mi?
+Bölmənin adı|Section name|Название раздела|Bölümün adı
+Üst bölmə|Parent section|Родительский раздел|Üst bölüm
+Dil açıldı|Language switched on|Язык включён|Dil açıldı
+Dil bağlandı|Language switched off|Язык выключен|Dil kapatıldı
+Bağladığınız dil saytdan dərhal yox olur. Yazdığınız tərcümələr silinmir, dili açanda geri qayıdır.|A language you switch off disappears from the website at once. Your translations are kept and return when you switch it on.|Выключенный язык сразу исчезает с сайта. Переводы не удаляются и вернутся, когда вы его включите.|Kapattığınız dil siteden hemen kalkar. Çevirileriniz silinmez, dili açınca geri gelir.
+Cəmi fayl|Total files|Всего файлов|Toplam dosya
+Tutduğu yer|Space used|Занято места|Kapladığı yer
+Serverdə boş yer|Free space on the server|Свободно на сервере|Sunucuda boş yer
+Bir faylın serverdəki limiti|Server limit for one file|Лимит сервера на один файл|Sunucuda tek dosya sınırı
+Köhnə saytdan köçürmə|Transfer from the old website|Перенос со старого сайта|Eski siteden aktarma
+Hələ köçürülməyən fayl|Files still to transfer|Осталось перенести|Henüz aktarılmayan dosya
+Sayların bütöv PDF-ləri və sertifikatlar köhnə saytdan bu serverə yazılır. Köçürülənə qədər sayt onları köhnə ünvandan açır. Bu səhifəni bağlamayın; yarımçıq qalsa, düyməni yenidən basın. Domeni yeni serverə yönəltməzdən əvvəl bitirin.|Full-issue PDFs and certificates are copied from the old website to this server. Until then the site opens them at the old address. Keep this page open; if it stops halfway, press the button again. Finish before pointing the domain to the new server.|Полные PDF номеров и сертификаты копируются со старого сайта на этот сервер. До этого сайт открывает их по старому адресу. Не закрывайте страницу; если перенос прервётся, нажмите кнопку снова. Завершите до переключения домена на новый сервер.|Sayıların tam PDF'leri ve sertifikalar eski siteden bu sunucuya kopyalanır. O zamana kadar site bunları eski adresten açar. Bu sayfayı kapatmayın; yarıda kalırsa düğmeye yeniden basın. Alan adını yeni sunucuya yönlendirmeden önce bitirin.
+Köçürmə bitdi|Transfer finished|Перенос завершён|Aktarma bitti
+Köçürməyə başla|Start the transfer|Начать перенос|Aktarmayı başlat
+Bütün fayllar bu serverdədir.|All files are on this server.|Все файлы на этом сервере.|Tüm dosyalar bu sunucuda.
+Son fayllar|Recent files|Последние файлы|Son dosyalar
+Fayl|File|Файл|Dosya
+Ölçü|Size|Размер|Boyut
+Hələ müraciət yoxdur. Saytdakı formadan göndərilən məqalələr burada görünəcək.|No submissions yet. Articles sent through the website form will appear here.|Заявок пока нет. Здесь появятся статьи, отправленные через форму на сайте.|Henüz başvuru yok. Sitedeki formdan gönderilen makaleler burada görünecek.
+Müraciətin statusu dəyişdi|Submission status changed|Статус заявки изменён|Başvurunun durumu değişti
+Müəllifə məktub göndərildi|Email sent to the author|Письмо автору отправлено|Yazara e-posta gönderildi
+Status saxlanıldı, amma məktub göndərilmədi. Parametrlərdə poçt ayarlarını yoxlayın.|The status was saved, but the email was not sent. Check the mail settings.|Статус сохранён, но письмо не отправлено. Проверьте настройки почты.|Durum kaydedildi ama e-posta gönderilemedi. Ayarlarda posta bilgilerini kontrol edin.
+Saxlanıldı, məktub göndərildi|Saved, email sent|Сохранено, письмо отправлено|Kaydedildi, e-posta gönderildi
+Say seçin|Choose an issue|Выберите номер|Sayı seçin
+Qaralama məqalə yaradıldı. Son PDF-i və səhifələri əlavə edin.|A draft article was created. Add the final PDF and page numbers.|Создан черновик статьи. Добавьте итоговый PDF и страницы.|Taslak makale oluşturuldu. Son PDF'yi ve sayfaları ekleyin.
+Müraciət silindi|Submission deleted|Заявка удалена|Başvuru silindi
+Zibil qutusuna atıldı|Moved to the recycle bin|Перемещено в корзину|Çöp kutusuna taşındı
+Müəllif|Author|Автор|Yazar
+Göndərilib|Sent|Отправлено|Gönderildi
+Faylı yüklə|Download the file|Скачать файл|Dosyayı indir
+Qərar|Decision|Решение|Karar
+Daxili qeyd|Internal note|Внутренняя заметка|İç not
+Müəllif bunu görmür.|The author does not see this.|Автор этого не видит.|Yazar bunu görmez.
+Məktubun mövzusu|Email subject|Тема письма|E-postanın konusu
+Müəllifə məktub (istəyə görə)|Email to the author (optional)|Письмо автору (необязательно)|Yazara e-posta (isteğe bağlı)
+Boş saxlasanız, məktub göndərilmir.|If left empty, no email is sent.|Если оставить пустым, письмо не отправляется.|Boş bırakırsanız e-posta gönderilmez.
+Məqaləni aç|Open the article|Открыть статью|Makaleyi aç
+Məlumatlar seçdiyiniz sayda qaralama məqalə kimi yaranır.|The details become a draft article in the issue you choose.|Данные станут черновиком статьи в выбранном номере.|Bilgiler seçtiğiniz sayıda taslak makale olarak oluşturulur.
+Əvvəlcə say yaradın|Create an issue first|Сначала создайте номер|Önce sayı oluşturun
+Müraciəti sil|Delete the submission|Удалить заявку|Başvuruyu sil
+Rəsm #|Picture #|Картина #|Resim #
+Rəsmin altındakı yazı|Caption under the picture|Подпись под картиной|Resmin altındaki yazı
+Başqa rəsm yüklə|Upload another picture|Загрузить другую картину|Başka resim yükle
+Eni ən azı 1400 piksel olsun.|At least 1400 pixels wide.|Ширина не менее 1400 пикселей.|Genişliği en az 1400 piksel olsun.
+İlkin rənglər: #11599b və #f5bb35|Original colours: #11599b and #f5bb35|Исходные цвета: #11599b и #f5bb35|İlk renkler: #11599b ve #f5bb35
+Brauzer nişanı (favicon)|Browser icon (favicon)|Значок сайта (favicon)|Tarayıcı simgesi (favicon)
+“Məqalə qəbulu” bloku|“Call for papers” block|Блок «Приём статей»|“Makale kabulü” bloğu
+Tələblər|Requirements|Требования|Koşullar
+Hər sətir bir tələbdir: əvvəl rəqəm, sonra dik xətt və izah.|One requirement per line: the figure, a vertical bar, then the description.|Одно требование на строку: число, вертикальная черта, описание.|Her satır bir koşuldur: önce rakam, sonra dik çizgi ve açıklama.
+“Laboratoriya haqqında” bloku|“About the laboratory” block|Блок «О лаборатории»|“Laboratuvar hakkında” bloğu
+Şəklin altındakı yazı|Caption under the image|Подпись под изображением|Görselin altındaki yazı
+Yeni qrup|New group|Новая группа|Yeni grup
+Əvvəlcə qrup yaradın, məsələn “Baş redaktor”.|Create a group first, for example “Editor-in-chief”.|Сначала создайте группу, например «Главный редактор».|Önce grup oluşturun, örneğin “Baş editör”.
+Adını dəyiş|Rename|Переименовать|Adını değiştir
+Üzv əlavə et|Add member|Добавить члена|Üye ekle
+Əvvəlcə qrupun üzvlərini silin|Delete the group's members first|Сначала удалите членов группы|Önce grubun üyelerini silin
+Heyət qrupu silindi|Board group deleted|Группа редколлегии удалена|Kurul grubu silindi
+Adı yazın|Enter the name|Введите название|Adı yazın
+Heyət dəyişdi|Board changed|Редколлегия изменена|Kurul değişti
+Qrupun adı|Group name|Название группы|Grubun adı
+Heyət üzvü silindi|Board member deleted|Член редколлегии удалён|Kurul üyesi silindi
+Yeni heyət üzvü|New board member|Новый член редколлегии|Yeni kurul üyesi
+Yeni üzv|New member|Новый член|Yeni üye
+Elmi ad, ad və soyad|Title, first and last name|Учёное звание, имя и фамилия|Unvan, ad ve soyad
+Ölkə|Country|Страна|Ülke
+Qrup|Group|Группа|Grup
+Üzvü sil|Delete the member|Удалить члена|Üyeyi sil
+Gizli|Hidden|Скрыто|Gizli
+ISSN 1234-5678 formasında olmalıdır|The ISSN must look like 1234-5678|ISSN должен иметь вид 1234-5678|ISSN 1234-5678 biçiminde olmalı
+Bu ünvan tutulub, başqasını yazın|This address is taken, choose another|Этот адрес занят, укажите другой|Bu adres kullanılıyor, başkasını yazın
+Saytdakı ünvanı|Address on the website|Адрес на сайте|Sitedeki adresi
+Boş saxlasanız, addan yaradılacaq.|If left empty, it is made from the name.|Если оставить пустым, создаётся из названия.|Boş bırakırsanız addan oluşturulur.
+Loqo|Logo|Логотип|Logo
+Saytda görünsün|Show on the website|Показывать на сайте|Sitede görünsün
+Yuxarı menyu|Top menu|Верхнее меню|Üst menü
+Aşağı menyu: Jurnal|Footer: Journal|Нижнее меню: Журнал|Alt menü: Dergi
+Aşağı menyu: Müəlliflərə|Footer: For authors|Нижнее меню: Авторам|Alt menü: Yazarlara
+Keçid https:// ilə başlamalıdır|The link must start with https://|Ссылка должна начинаться с https://|Bağlantı https:// ile başlamalı
+Menyu bəndinin adını yazın|Enter the menu item name|Введите название пункта меню|Menü öğesinin adını yazın
+Menyu boş qala bilməz|The menu cannot be empty|Меню не может быть пустым|Menü boş kalamaz
+Hara aparır|Leads to|Куда ведёт|Nereye gider
+Başqa ünvan|Another address|Другой адрес|Başka adres
+Bənd əlavə et|Add item|Добавить пункт|Öğe ekle
+İşarəni götürəndə bənd gizlənir. Hər dilin adı ayrıca yazılır. Məzmunu olmayan bölmə saytda özü gizlənir.|Untick an item to hide it. Each language has its own label. Sections without content are hidden automatically.|Снимите галочку, чтобы скрыть пункт. Для каждого языка своё название. Разделы без содержания скрываются сами.|İşareti kaldırınca öğe gizlenir. Her dilin adı ayrı yazılır. İçeriği olmayan bölüm sitede kendiliğinden gizlenir.
+Məqalə seçin|Choose an article|Выберите статью|Makale seçin
+Məqalələrin statusu dəyişdi|Article statuses changed|Статус статей изменён|Makalelerin durumu değişti
+Seç|Select|Выбрать|Seç
+Başlıq, müəllif və ya DOI|Title, author or DOI|Название, автор или DOI|Başlık, yazar veya DOI
+Bütün statuslar|All statuses|Все статусы|Tüm durumlar
+Hamısını seç|Select all|Выбрать все|Tümünü seç
+Seçilənlərə tətbiq et|Apply to selected|Применить к выбранным|Seçilenlere uygula
+Məqalə silindi|Article deleted|Статья удалена|Makale silindi
+Məqalənin öz dilində (#) başlığını yazın|Enter the title in the article's own language (#)|Введите название на языке статьи (#)|Makalenin kendi dilinde (#) başlığını yazın
+Son səhifə birincidən kiçikdir|The last page is before the first|Последняя страница меньше первой|Son sayfa ilkinden küçük
+DOI 10.xxxx/... formasında olmalıdır|The DOI must look like 10.xxxx/...|DOI должен иметь вид 10.xxxx/...|DOI 10.xxxx/... biçiminde olmalı
+Müəllifin soyadını yazın|Enter the author's last name|Введите фамилию автора|Yazarın soyadını yazın
+E-poçt düzgün deyil|The email is not valid|Неверная эл. почта|E-posta geçerli değil
+PDF seçdiyiniz dildə başlıq da yazın|Enter a title too in the language of the PDF|Укажите название на том языке, для которого выбран PDF|PDF seçtiğiniz dilde başlık da yazın
+Saxlanıldı. Məqalə sayı dərc edəndə saytda görünəcək.|Saved. The article will appear once its issue is published.|Сохранено. Статья появится на сайте после публикации номера.|Kaydedildi. Makale, sayı yayımlanınca sitede görünecek.
+İş yeri, vəzifə və elmi dərəcə|Workplace, position and degree|Место работы, должность и учёная степень|Kurum, görev ve akademik derece
+Seçilməyib|Not selected|Не выбрано|Seçilmedi
+Saytın ümumi lisenziyası|The website's default licence|Общая лицензия сайта|Sitenin genel lisansı
+Tam mətn və ünvan (istəyə görə)|Full text and address (optional)|Полный текст и адрес (необязательно)|Tam metin ve adres (isteğe bağlı)
+Boş saxlasanız, başlıqdan yaradılacaq. Dəyişsəniz, köhnə ünvan yenisinə yönələcək.|If left empty, it is made from the title. If you change it, the old address will redirect to the new one.|Если оставить пустым, создаётся из заголовка. При изменении старый адрес будет вести на новый.|Boş bırakırsanız başlıktan oluşturulur. Değiştirirseniz eski adres yenisine yönlenir.
+Məqalənin tam mətni|Full text of the article|Полный текст статьи|Makalenin tam metni
+Məqalənin dili|Article language|Язык статьи|Makalenin dili
+Məqalənin yazıldığı dil.|The language the article is written in.|Язык, на котором написана статья.|Makalenin yazıldığı dil.
+Birinci səhifə|First page|Первая страница|İlk sayfa
+Son səhifə|Last page|Последняя страница|Son sayfa
+Lisenziya|Licence|Лицензия|Lisans
+Birinci səhifənin şəkli (istəyə görə)|Image of the first page (optional)|Изображение первой страницы (необязательно)|İlk sayfanın görseli (isteğe bağlı)
+Soyadı yazanda bazadakı müəlliflər təklif olunur. Sıra saytdakı sıradır.|Existing authors are suggested as you type the last name. The order here is the order on the website.|При вводе фамилии предлагаются авторы из базы. Порядок такой же, как на сайте.|Soyadı yazarken kayıtlı yazarlar önerilir. Sıra, sitedeki sıradır.
+Məqaləni sil|Delete the article|Удалить статью|Makaleyi sil
+Əlaqə forması|Contact form|Форма связи|İletişim formu
+Kimdən|From|От кого|Kimden
+Mesaj silindi|Message deleted|Сообщение удалено|Mesaj silindi
+Cavab yaz|Reply|Ответить|Yanıtla
+Yeni müəllif|New author|Новый автор|Yeni yazar
+Ad, ORCID və ya e-poçt|Name, ORCID or email|Имя, ORCID или эл. почта|Ad, ORCID veya e-posta
+# müəllif|# authors|Авторов: #|# yazar
+Müəllif tapılmadı|Author not found|Автор не найден|Yazar bulunamadı
+Müəlliflər birləşdirildi|Authors merged|Авторы объединены|Yazarlar birleştirildi
+Birləşdirildi|Merged|Объединено|Birleştirildi
+Məqaləsi olan müəllif silinmir|An author with articles cannot be deleted|Автора со статьями удалить нельзя|Makalesi olan yazar silinemez
+Müəllif silindi|Author deleted|Автор удалён|Yazar silindi
+Bu ORCID artıq bu müəllifdədir: #|This ORCID already belongs to #|Этот ORCID уже указан у автора: #|Bu ORCID şu yazarda kayıtlı: #
+Müəllif dəyişdi|Author changed|Автор изменён|Yazar değişti
+Təkrar müəllifi birləşdir|Merge a duplicate author|Объединить дубликат автора|Yinelenen yazarı birleştir
+Bu müəllif iki dəfə yazılıbsa, düzgün olanı seçin: bütün məqalələr ona keçəcək, bu qeyd silinəcək.|If this author was entered twice, choose the correct entry: all articles move to it and this entry is deleted.|Если автор записан дважды, выберите правильную запись: все статьи перейдут к ней, а эта будет удалена.|Bu yazar iki kez kaydedilmişse doğru olanı seçin: tüm makaleler ona geçer, bu kayıt silinir.
+Birləşdirilsin?|Merge them?|Объединить?|Birleştirilsin mi?
+Düzgün müəllif|Correct author|Правильный автор|Doğru yazar
+Seçin|Choose|Выберите|Seçin
+Birləşdir|Merge|Объединить|Birleştir
+Müəllifi sil|Delete the author|Удалить автора|Yazarı sil
+Nüsxə yükləndi|Backup downloaded|Копия скачана|Yedek indirildi
+Ehtiyat nüsxə yaradıldı|Backup created|Резервная копия создана|Yedek oluşturuldu
+Nüsxə hazırdır|The backup is ready|Копия готова|Yedek hazır
+Baza|Database|База данных|Veritabanı
+Yüklə|Download|Скачать|İndir
+PDF-ləri əlavə et|Add the PDFs|Добавить PDF|PDF'leri ekle
+Faylların nüsxəsi|Back up the files|Копия файлов|Dosyaları yedekle
+Bazanın nüsxəsi|Back up the database|Копия базы|Veritabanını yedekle
+Baza hər gün (30 gün saxlanır), fayllar həftədə bir dəfə avtomatik nüsxələnir. Bunun üçün hostinqdə bu əmri gündəlik işə (cron) əlavə edin:|The database is backed up daily (kept for 30 days) and the files weekly. For this, add the following command as a daily cron job on your hosting:|База копируется ежедневно (хранится 30 дней), файлы раз в неделю. Для этого добавьте на хостинге ежедневное задание (cron):|Veritabanı her gün (30 gün saklanır), dosyalar haftada bir yedeklenir. Bunun için hostingde bu komutu günlük görev (cron) olarak ekleyin:
+Hələ nüsxə yoxdur.|No backups yet.|Копий пока нет.|Henüz yedek yok.
+Nüsxəni vaxtaşırı öz kompüterinizə də yükləyin: server itsə, ancaq o qalır. Bərpa qaydası quraşdırma təlimatındadır.|Download a copy to your own computer from time to time: if the server is lost, it is all that remains. The installation guide explains how to restore.|Время от времени скачивайте копию на свой компьютер: если сервер пропадёт, останется только она. Как восстановить, описано в инструкции по установке.|Yedeği ara sıra kendi bilgisayarınıza da indirin: sunucu kaybolursa yalnızca o kalır. Geri yükleme, kurulum kılavuzunda anlatılıyor.
+Keş təmizləndi|Cache cleared|Кэш очищен|Önbellek temizlendi
+Yoxlama məktubu|Test email|Проверочное письмо|Deneme e-postası
+Poçt ayarları işləyir.|The mail settings work.|Настройки почты работают.|Posta ayarları çalışıyor.
+Məktub göndərildi: #|Email sent: #|Письмо отправлено: #|E-posta gönderildi: #
+Keşi təmizlə|Clear the cache|Очистить кэш|Önbelleği temizle
+Saytın başlığı (Google üçün)|Website title (for Google)|Заголовок сайта (для Google)|Site başlığı (Google için)
+Boş qalsa, jurnalın adı istifadə olunur.|If empty, the journal name is used.|Если пусто, используется название журнала.|Boş kalırsa derginin adı kullanılır.
+Saytın qısa təsviri (Google üçün)|Short website description (for Google)|Краткое описание сайта (для Google)|Sitenin kısa açıklaması (Google için)
+Saytda görünən e-poçt|Email shown on the website|Эл. почта на сайте|Sitede görünen e-posta
+Bildirişlər hansı e-poçta gəlsin|Email for notifications|Почта для уведомлений|Bildirimlerin geleceği e-posta
+Boş qalsa, saytdakı e-poçta gəlir. Bir neçəsini vergüllə ayırın.|If empty, they go to the website email. Separate several with commas.|Если пусто, приходят на почту сайта. Несколько адресов разделяйте запятыми.|Boş kalırsa sitedeki e-postaya gelir. Birden çoksa virgülle ayırın.
+Məqalələrin lisenziyası|Article licence|Лицензия статей|Makalelerin lisansı
+Göstərilməsin|Do not show|Не показывать|Gösterilmesin
+Seçsəniz, hər məqalədə bu Creative Commons lisenziyası yazılacaq.|If selected, this Creative Commons licence is shown on every article.|Если выбрать, эта лицензия Creative Commons будет указана в каждой статье.|Seçerseniz her makalede bu Creative Commons lisansı yazılır.
+Poçt göndərmə (SMTP)|Sending email (SMTP)|Отправка почты (SMTP)|E-posta gönderimi (SMTP)
+Məktubların spam qovluğuna düşməməsi üçün poçt xidmətinizin məlumatlarını yazın. Boş qalsa, serverin öz poçtu istifadə olunur.|Enter your mail service details so that emails do not land in spam. If empty, the server's own mail is used.|Укажите данные почтового сервиса, чтобы письма не попадали в спам. Если пусто, используется почта сервера.|E-postalar spam klasörüne düşmesin diye posta servisinizin bilgilerini yazın. Boş kalırsa sunucunun kendi postası kullanılır.
+SMTP server|SMTP server|SMTP-сервер|SMTP sunucusu
+Port|Port|Порт|Port
+Parol saxlanılıb. Dəyişmək üçün yenisini yazın.|A password is saved. Enter a new one to change it.|Пароль сохранён. Чтобы изменить, введите новый.|Parola kayıtlı. Değiştirmek için yenisini yazın.
+Gmail üçün adi parol yox, “tətbiq parolu” lazımdır.|Gmail needs an “app password”, not your normal one.|Для Gmail нужен «пароль приложения», а не обычный.|Gmail için normal parola değil, “uygulama şifresi” gerekir.
+Göndərən ünvan|Sender address|Адрес отправителя|Gönderen adresi
+Sayın səhifəsindəki “Crossref XML” faylında yazılır.|Used in the “Crossref XML” file on the issue page.|Указывается в файле «Crossref XML» на странице номера.|Sayı sayfasındaki “Crossref XML” dosyasında yazılır.
+Təqdim edənin adı|Depositor name|Имя депозитора|Gönderenin adı
+Təqdim edənin e-poçtu|Depositor email|Эл. почта депозитора|Gönderenin e-postası
+Özümə yoxlama məktubu göndər|Send me a test email|Отправить себе проверочное письмо|Kendime deneme e-postası gönder
+Hazırkı parol yanlışdır|The current password is wrong|Текущий пароль неверен|Mevcut parola yanlış
+Parol dəyişdi|Password changed|Пароль изменён|Parola değişti
+Parol dəyişdi, başqa cihazlardan çıxış edildi|Password changed; other devices were signed out|Пароль изменён, на других устройствах выполнен выход|Parola değişti, diğer cihazlardan çıkış yapıldı
+İki mərhələli giriş açıldı|Two-step sign-in turned on|Двухэтапный вход включён|İki aşamalı giriş açıldı
+İki mərhələli giriş söndürüldü|Two-step sign-in turned off|Двухэтапный вход выключен|İki aşamalı giriş kapatıldı
+Parolu dəyiş|Change password|Изменить пароль|Parolayı değiştir
+Hazırkı parol|Current password|Текущий пароль|Mevcut parola
+İki mərhələli giriş|Two-step sign-in|Двухэтапный вход|İki aşamalı giriş
+Söndür|Turn off|Выключить|Kapat
+Google Authenticator və ya oxşar tətbiqdə “açarı əl ilə daxil et” seçin və bu açarı yazın:|In Google Authenticator or a similar app choose “Enter a setup key” and type this key:|В Google Authenticator или похожем приложении выберите «Ввести ключ настройки» и укажите этот ключ:|Google Authenticator veya benzeri uygulamada “Kurulum anahtarı gir”i seçip bu anahtarı yazın:
+Telefondan açmısınızsa, tətbiqə birbaşa əlavə et|On your phone? Add it straight to the app|Если вы с телефона, добавьте прямо в приложение|Telefondan açtıysanız doğrudan uygulamaya ekleyin
+Tətbiqdəki 6 rəqəmli kod|6-digit code from the app|6-значный код из приложения|Uygulamadaki 6 haneli kod
+Aç|Turn on|Включить|Aç
+Bu məqalələrdə başlıq və ya müəllif yoxdur|These articles have no title or author|В этих статьях нет названия или автора|Bu makalelerde başlık veya yazar yok
+Say dərc olundu|Issue published|Номер опубликован|Sayı yayımlandı
+Say dərc olundu. Dərc edilən məqalə: #|Issue published. Articles published: #|Номер опубликован. Опубликовано статей: #|Sayı yayımlandı. Yayımlanan makale: #
+Say dərcdən çıxarıldı|Issue unpublished|Номер снят с публикации|Sayı yayından kaldırıldı
+Say və məqalələri saytdan gizləndi|The issue and its articles are hidden from the website|Номер и его статьи скрыты с сайта|Sayı ve makaleleri siteden gizlendi
+Əvvəlcə bu sayın məqalələrini silin və ya başqa saya keçirin|First delete this issue's articles or move them to another issue|Сначала удалите статьи номера или перенесите их в другой|Önce bu sayının makalelerini silin veya başka sayıya taşıyın
+Say silindi|Issue deleted|Номер удалён|Sayı silindi
+İli düzgün yazın|Enter a valid year|Введите правильный год|Yılı doğru yazın
+Çıxış tarixi|Publication date|Дата выхода|Yayın tarihi
+Boş qalsa, dərc etdiyiniz gün yazılır.|If empty, the day you publish is used.|Если пусто, ставится день публикации.|Boş kalırsa yayımladığınız gün yazılır.
+Səhifələrin sayı|Number of pages|Количество страниц|Sayfa sayısı
+Xüsusi ad|Special name|Особое название|Özel ad
+Yalnız cild nömrəsi olmayan saylar üçün, məsələn №1(7).|Only for issues without a volume number, such as №1(7).|Только для номеров без тома, например №1(7).|Yalnızca cilt numarası olmayan sayılar için, örneğin №1(7).
+Boş saxlasanız, avtomatik yaradılacaq.|If left empty, it is created automatically.|Если оставить пустым, создаётся автоматически.|Boş bırakırsanız otomatik oluşturulur.
+Üz qabığı|Cover|Обложка|Kapak
+Sayı sil|Delete the issue|Удалить номер|Sayıyı sil
+Mətni yazılmayan səhifə saytda və menyuda görünmür.|A page without text does not appear on the website or in the menu.|Страница без текста не видна на сайте и в меню.|Metni yazılmayan sayfa sitede ve menüde görünmez.
+Səhifə silindi|Page deleted|Страница удалена|Sayfa silindi
+Bütün jurnallarda|In all journals|Во всех журналах|Tüm dergilerde
+Aşağı menyuya da əlavə et|Also add to the footer menu|Добавить и в нижнее меню|Alt menüye de ekle
+Səhifəni sil|Delete the page|Удалить страницу|Sayfayı sil
+# işarələrinin sayı eyni qalmalıdır|The number of # signs must stay the same|Количество знаков # должно остаться прежним|# işaretlerinin sayısı aynı kalmalı
+Tərcümələr dəyişdi|Translations changed|Переводы изменены|Çeviriler değişti
+Dəyişdirilib|Changed|Изменено|Değiştirildi
+Düymə, başlıq və bildiriş yazıları. # işarəsinin yerinə rəqəm və ya ad düşür, onu saxlayın. Sahəni boşaltsanız, ilkin mətn qayıdır.|Text of buttons, headings and notices. A number or name replaces the # sign, so keep it. Empty a field to restore the original.|Тексты кнопок, заголовков и уведомлений. Вместо знака # подставляется число или имя, сохраните его. Очистите поле, чтобы вернуть исходный текст.|Düğme, başlık ve bildirim yazıları. # işaretinin yerine sayı veya ad gelir, onu koruyun. Alanı boşaltırsanız ilk metin geri gelir.
+Söz və ya cümlə|Word or phrase|Слово или фраза|Kelime veya cümle
+Bağlanıb|Disabled|Отключён|Kapatıldı
+Yeni istifadəçi|New user|Новый пользователь|Yeni kullanıcı
+Son giriş|Last sign-in|Последний вход|Son giriş
+Rolların icazələri|Role permissions|Права ролей|Rollerin yetkileri
+Parol keçidi yaradıldı|Password link created|Создана ссылка для пароля|Parola bağlantısı oluşturuldu
+Ad və e-poçtu düzgün yazın|Enter a valid name and email|Введите правильные имя и эл. почту|Adı ve e-postayı doğru yazın
+Bu e-poçtla hesab var|An account with this email already exists|Аккаунт с этой почтой уже есть|Bu e-posta ile hesap var
+Hesab yaradıldı. Aşağıdakı keçidi istifadəçiyə göndərin.|Account created. Send the link below to the user.|Аккаунт создан. Отправьте пользователю ссылку ниже.|Hesap oluşturuldu. Aşağıdaki bağlantıyı kullanıcıya gönderin.
+İstifadəçi dəyişdi|User changed|Пользователь изменён|Kullanıcı değişti
+Parol təyin etmə keçidi|Link to set the password|Ссылка для установки пароля|Parola belirleme bağlantısı
+Keçid 1 saat keçərlidir və bir dəfə istifadə olunur.|The link is valid for 1 hour and works once.|Ссылка действует 1 час и срабатывает один раз.|Bağlantı 1 saat geçerlidir ve bir kez kullanılır.
+Öz rolunuzu dəyişə və ya hesabınızı bağlaya bilməzsiniz.|You cannot change your own role or disable your own account.|Нельзя изменить свою роль или отключить свой аккаунт.|Kendi rolünüzü değiştiremez veya hesabınızı kapatamazsınız.
+Hesab aktivdir|The account is active|Аккаунт активен|Hesap etkin
+Parol yeniləmə keçidi yarat|Create a password reset link|Создать ссылку для сброса пароля|Parola yenileme bağlantısı oluştur
+İki mərhələli girişi söndür|Turn off two-step sign-in|Выключить двухэтапный вход|İki aşamalı girişi kapat
+Söndürülsün?|Turn it off?|Выключить?|Kapatılsın mı?
+Sertifikat|Certificate|Сертификат|Sertifika
+Xüsusi nəşr|Special publication|Специальное издание|Özel yayın
+Sertifikatlar əlavə olundu|Certificates added|Сертификаты добавлены|Sertifikalar eklendi
+Əlavə olundu: #|Added: #|Добавлено: #|Eklendi: #
+Təsdiqlə|Approve|Одобрить|Onayla
+Bir neçə sertifikatı birdən yüklə|Upload several certificates at once|Загрузить несколько сертификатов сразу|Birden çok sertifikayı bir kerede yükle
+PDF faylları|PDF files|PDF-файлы|PDF dosyaları
+Faylın adı sertifikatın adı olur, məsələn: Zərintac Şükürzadə.pdf|The file name becomes the certificate name, for example: Zərintac Şükürzadə.pdf|Имя файла станет именем сертификата, например: Zərintac Şükürzadə.pdf|Dosya adı sertifikanın adı olur, örneğin: Zərintac Şükürzadə.pdf
+Yazı təsdiqləndi|Post approved|Публикация одобрена|Yazı onaylandı
+Dərc olundu|Published|Опубликовано|Yayımlandı
+Dərc olunmuş yazını yalnız redaktor silə bilər|Only an editor can delete a published post|Опубликованную запись может удалить только редактор|Yayımlanmış yazıyı yalnızca editör silebilir
+Yazı silindi|Post deleted|Публикация удалена|Yazı silindi
+Kontent rolu: yazı redaktorun təsdiqindən sonra dərc olunur.|Content role: the post is published after an editor approves it.|Роль «Контент»: запись публикуется после одобрения редактором.|İçerik rolü: yazı, editör onayından sonra yayımlanır.
+Əsas şəkil|Main image|Главное изображение|Ana görsel
+Fayl (kitab, sertifikat, nəşr)|File (book, certificate, publication)|Файл (книга, сертификат, издание)|Dosya (kitap, sertifika, yayın)
+Ana səhifədə birinci göstər|Show first on the home page|Показывать первой на главной|Ana sayfada ilk göster
+Yazını sil|Delete the post|Удалить запись|Yazıyı sil
+Yönləndirmə silindi|Redirect deleted|Перенаправление удалено|Yönlendirme silindi
+Hər iki ünvanı yazın|Enter both addresses|Введите оба адреса|Her iki adresi yazın
+Ünvanlar eynidir|The addresses are the same|Адреса совпадают|Adresler aynı
+Yönləndirmə əlavə olundu|Redirect added|Перенаправление добавлено|Yönlendirme eklendi
+Google-da və başqa saytlarda qalan köhnə keçidlər yeni səhifələrə yönəlir (301).|Old links in Google and on other sites lead to the new pages (301).|Старые ссылки в Google и на других сайтах ведут на новые страницы (301).|Google'da ve başka sitelerde kalan eski bağlantılar yeni sayfalara yönlenir (301).
+Köhnə ünvan|Old address|Старый адрес|Eski adres
+Yeni ünvan|New address|Новый адрес|Yeni adres
+Əlavə et|Add|Добавить|Ekle
+İstifadə|Uses|Переходов|Kullanım
+Yazı|Post|Публикация|Yazı
+Müraciət|Submission|Заявка|Başvuru
+Əvvəlcə məqalənin sayını bərpa edin|Restore the article's issue first|Сначала восстановите номер статьи|Önce makalenin sayısını geri yükleyin
+Eyni cild və say artıq var, bərpa olunmadı|The same volume and issue already exists, not restored|Такой том и номер уже есть, не восстановлено|Aynı cilt ve sayı zaten var, geri yüklenmedi
+Bərpa edildi|Restored|Восстановлено|Geri yüklendi
+Bu qeyd başqa yazılarda istifadə olunur, silinmədi|This entry is used elsewhere and was not deleted|Запись используется в других местах и не удалена|Bu kayıt başka yerde kullanılıyor, silinmedi
+Həmişəlik silindi|Permanently deleted|Удалено навсегда|Kalıcı olarak silindi
+Bərpa et|Restore|Восстановить|Geri yükle
+Həmişəlik sil|Delete permanently|Удалить навсегда|Kalıcı olarak sil
+Geri qaytarmaq olmayacaq. Silinsin?|This cannot be undone. Delete?|Отменить будет нельзя. Удалить?|Geri alınamaz. Silinsin mi?
+Silinən hər şey burada qalır. Yalnız super admin həmişəlik silə bilər.|Everything you delete stays here. Only a super admin can delete permanently.|Всё удалённое хранится здесь. Навсегда удалить может только супер-админ.|Silinen her şey burada kalır. Kalıcı olarak yalnızca süper yönetici silebilir.
+Silinib|Deleted|Удалено|Silindi
+Zibil qutusu boşdur.|The recycle bin is empty.|Корзина пуста.|Çöp kutusu boş.
+# üz qabığı|Cover: #|Обложка: #|Kapak: #
+Neçə edir: #?|How much is #?|Сколько будет #?|Kaç eder: #?
+Cild #|Volume #|Том #|Cilt #
+Burada oxu|Read here|Читать здесь|Burada oku
+PDF-i yüklə|Download PDF|Скачать PDF|PDF'yi indir
+Məqalə bu Creative Commons lisenziyası ilə yayılır.|This article is distributed under this Creative Commons licence.|Статья распространяется по этой лицензии Creative Commons.|Makale bu Creative Commons lisansıyla dağıtılır.
+Mesajınız göndərildi. Təşəkkür edirik.|Your message has been sent. Thank you.|Сообщение отправлено. Спасибо.|Mesajınız gönderildi. Teşekkür ederiz.
+Məzmuna keç|Skip to content|Перейти к содержанию|İçeriğe geç
+Faylı aç|Open the file|Открыть файл|Dosyayı aç
+Bütün bölmələr|All sections|Все разделы|Tüm bölümler
+Müraciətin nömrəsi: #. Təsdiq məktubu e-poçtunuza göndərilir.|Submission number: #. A confirmation is being sent to your email.|Номер заявки: #. Подтверждение отправляется на вашу почту.|Başvuru numarası: #. Onay e-postası adresinize gönderiliyor.
+Açar sözlər (ən azı 5, vergüllə)|Keywords (at least 5, separated by commas)|Ключевые слова (не менее 5, через запятую)|Anahtar kelimeler (en az 5, virgülle)
+Anketiniz göndərildi. Təşəkkür edirik.|Your questionnaire has been sent. Thank you.|Анкета отправлена. Спасибо.|Anketiniz gönderildi. Teşekkür ederiz.
+Anket ödəniş edildikdən sonra doldurulur.|Fill in the questionnaire after making the payment.|Анкета заполняется после оплаты.|Anket, ödeme yapıldıktan sonra doldurulur.
+Sayt quraşdırıldı|Website installed|Сайт установлен|Site kuruldu

@@ -1,0 +1,2 @@
+<?php require_once '_parts.php'; echo p_inner(t('Sertifikatlar')); ?>
+<div class="w" style="padding-top:44px;padding-bottom:90px"><p class="mute"><?= t('Cəmi # sertifikat, hər biri PDF.',count($l)) ?></p><div class="brd" style="columns:3 240px"><?php foreach ($l as $c): ?><div><?php if ($c['file_id']): ?><a href="<?= Files::url($c['file_id']) ?>" target="_blank" rel="noopener"><?= e($c['title']) ?></a><?php else: ?><?= e($c['title']) ?><?php endif ?></div><?php endforeach ?></div></div>

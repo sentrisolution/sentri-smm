@@ -1,0 +1,5 @@
+/vendor/
+/config.php
+/storage/*
+!/storage/.htaccess
+/seed/tmp/
