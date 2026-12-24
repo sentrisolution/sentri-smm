@@ -56,3 +56,5 @@ img{max-width:100%;display:block}button,input,select,textarea{font:inherit;color
 .ro .btn,.ro .act{display:none}
 .ft:before{display:none}.rail.arc{grid-template-columns:none}.cur .cov .dl{margin-top:26px}
 @media(max-width:860px){.cur .cov .dl{display:none}.say .cov .dl{display:grid}.row{flex-wrap:wrap}.row input:not([type=checkbox]){flex:1 1 100px;width:auto}}
+.mb{display:none}
+@media(max-width:860px){.cp aside .logo{padding-bottom:10px}.mb{display:block;width:100%;text-align:left;background:#fff;color:var(--ink);border:0;border-radius:4px;padding:12px 14px;font-weight:650}.mb:after{content:"▾";float:right}.cp aside nav,.cp aside label{display:none!important}.cp aside.on nav{display:block!important;margin-top:8px}.cp aside.on label{display:block!important}.cp aside.on hr{display:block}.cph .act .btn{flex:1 1 auto}}
